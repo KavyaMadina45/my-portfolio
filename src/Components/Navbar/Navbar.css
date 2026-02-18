@@ -1,0 +1,42 @@
+.navbar{
+    display:flex;
+    align-items: center;
+    justify-content:space-between;
+    margin:20px 170px;
+}
+.nav-menu{
+    display:flex;
+    align-items:center;
+    list-style:none;
+    gap:60px;
+    font-size:20px;
+    font-style: bold;
+    cursor: pointer;
+    
+}
+.nav-menu li:hover{
+    color:#a18cd1;
+}
+/* .nav-connect{
+    padding:10px 16px;
+    border-radius: 50px;
+    background:radial-gradient(gray,white);
+    font-size:16px;
+    cursor:pointer;
+    color:black;
+    margin-left:20px;
+}
+.nav-connect:hover{
+    transform:scale(1.04);
+} */
+h1{
+    
+    background: linear-gradient(90deg,#a18cd1,#fbc2eb);
+    margin-right:50px;
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+span{
+    color:white;
+}
